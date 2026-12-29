@@ -22,6 +22,11 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true
   },
+ 
+  // // 🔐 Password reset token aur expiry time
+  resetPasswordToken: { type: String },
+  resetPasswordExpires: { type: Date },
+
   role: {
     type: String,
     enum: ['user', 'admin'],
